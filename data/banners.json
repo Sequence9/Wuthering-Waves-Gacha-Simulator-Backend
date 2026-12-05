@@ -1,4 +1,25 @@
 {
+  "lily_v38_p1_banner": {
+    "name": "Bloom of Yesterday's Dreamsoil",
+    "featured_5star": "Lily",
+    "standard_5stars": ["Verina", "Encore", "Calcharo", "Jianxin", "Lingyang"],
+	"rate_up_4stars": ["Youhu", "Aalto", "Yangyang"],
+    "rates": { "5star": 0.008, "4star": 0.06 }
+  },
+  "sigrika_v38_p1_banner": {
+    "name": "When the Runes Glitter",
+    "featured_5star": "Sigrika",
+    "standard_5stars": ["Verina", "Encore", "Calcharo", "Jianxin", "Lingyang"],
+	"rate_up_4stars": ["Youhu", "Aalto", "Yangyang"],
+    "rates": { "5star": 0.008, "4star": 0.06 }
+  },
+  "qiuyuan_v38_p1_banner": {
+    "name": "Wanderer Knows No Far and Near",
+    "featured_5star": "Qiuyuan",
+    "standard_5stars": ["Verina", "Encore", "Calcharo", "Jianxin", "Lingyang"],
+	"rate_up_4stars": ["Youhu", "Aalto", "Yangyang"],
+    "rates": { "5star": 0.008, "4star": 0.06 }
+  },
   "lynae_banner": {
     "name": "Requiem Without End",
     "featured_5star": "Lynae",
