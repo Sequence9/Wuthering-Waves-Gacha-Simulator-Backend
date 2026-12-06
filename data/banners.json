@@ -12,5 +12,26 @@
     "standard_5stars": ["Verina", "Encore", "Calcharo", "Jianxin", "Lingyang"],
 	"rate_up_4stars": ["Chixia", "Danjin", "Mortefi"],
     "rates": { "5star": 0.008, "4star": 0.06 }
+  },
+  "yangyang_xuanling_v38_p2_banner": {
+    "name": "Voices on Azure Feathers",
+    "featured_5star": "Yangyang: Xuanling",
+    "standard_5stars": ["Verina", "Encore", "Calcharo", "Jianxin", "Lingyang"],
+	"rate_up_4stars": ["Danjin", "Baizhi", "Yuanwu"],
+    "rates": { "5star": 0.008, "4star": 0.06 }
+  },
+  "suisui_v38_p2_banner": {
+    "name": "Blessings From Dewy Winds",
+    "featured_5star": "Suisui",
+    "standard_5stars": ["Verina", "Encore", "Calcharo", "Jianxin", "Lingyang"],
+	"rate_up_4stars": ["Danjin", "Baizhi", "Yuanwu"],
+    "rates": { "5star": 0.008, "4star": 0.06 }
+  },
+  "hiyuki_v38_p2_banner": {
+    "name": "Thousand Futures Mirrored in Snow",
+    "featured_5star": "Hiyuki",
+    "standard_5stars": ["Verina", "Encore", "Calcharo", "Jianxin", "Lingyang"],
+	"rate_up_4stars": ["Danjin", "Baizhi", "Yuanwu"],
+    "rates": { "5star": 0.008, "4star": 0.06 }
   }
 }
