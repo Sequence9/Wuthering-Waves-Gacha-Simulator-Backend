@@ -4,6 +4,7 @@ from .gacha_logic import perform_pull
 from .models import GachaResponse
 import json
 import random
+from pathlib import Path
 
 app = FastAPI(title="WuWa Convene Simulator 2026")
 db = RedisManager()
@@ -14,7 +15,8 @@ STANDARD_4STAR_POOL = [
     "Dauntless Evernight", "Helios Cleaver", "Lunar Cutter", "Novaburst", "Overture", "Undying Flame"
 ]
 
-with open("data/banners.json", "r") as f:
+banner_path = Path(__file__).resolve().parents[1] / "data" / "banners.json"
+with banner_path.open(encoding="utf-8") as f:
     BANNERS = json.load(f)
 
 @app.get("/health")
