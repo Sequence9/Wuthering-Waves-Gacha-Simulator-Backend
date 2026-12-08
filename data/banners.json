@@ -27,6 +27,27 @@
 	"rate_up_4stars": ["Chixia", "Danjin", "Mortefi"],
     "rates": { "5star": 0.008, "4star": 0.06 }
   },
+  "jingran_v36_p2_banner": {
+    "name": "Where Santu Beckons",
+    "featured_5star": "Jingran",
+    "standard_5stars": ["Verina", "Encore", "Calcharo", "Jianxin", "Lingyang"],
+	"rate_up_4stars": ["Mortefi", "Aalto", "Yuanwu"],
+    "rates": { "5star": 0.008, "4star": 0.06 }
+  },
+  "hiyuki_v36_p2_banner": {
+    "name": "Thousand Futures Mirrored in Snow",
+    "featured_5star": "Hiyuki",
+    "standard_5stars": ["Verina", "Encore", "Calcharo", "Jianxin", "Lingyang"],
+	"rate_up_4stars": ["Mortefi", "Aalto", "Yuanwu"],
+    "rates": { "5star": 0.008, "4star": 0.06 }
+  },
+  "mornye_v36_p2_banner": {
+    "name": "Distant May the Starlights Be",
+    "featured_5star": "Mornye",
+    "standard_5stars": ["Verina", "Encore", "Calcharo", "Jianxin", "Lingyang"],
+	"rate_up_4stars": ["Mortefi", "Aalto", "Yuanwu"],
+    "rates": { "5star": 0.008, "4star": 0.06 }
+  },
   "hsin_v37_p1_banner": {
     "name": "As Full as Tonight, Forever",
     "featured_5star": "Hsin",
