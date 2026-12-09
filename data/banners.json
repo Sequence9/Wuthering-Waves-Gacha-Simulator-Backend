@@ -27,6 +27,20 @@
 	"rate_up_4stars": ["Chixia", "Danjin", "Mortefi"],
     "rates": { "5star": 0.008, "4star": 0.06 }
   },
+  "qingxiao_v36_p1_banner": {
+    "name": "Wind of Transcendence",
+    "featured_5star": "Qingxiao",
+    "standard_5stars": ["Verina", "Encore", "Calcharo", "Jianxin", "Lingyang"],
+	"rate_up_4stars": ["Yangyang", "Baizhi", "Sanhua"],
+    "rates": { "5star": 0.008, "4star": 0.06 }
+  },
+  "denia_v36_p1_banner": {
+    "name": "False Promise for Tomorrow",
+    "featured_5star": "Denia",
+    "standard_5stars": ["Verina", "Encore", "Calcharo", "Jianxin", "Lingyang"],
+	"rate_up_4stars": ["Yangyang", "Baizhi", "Sanhua"],
+    "rates": { "5star": 0.008, "4star": 0.06 }
+  },
   "jingran_v36_p2_banner": {
     "name": "Where Santu Beckons",
     "featured_5star": "Jingran",
