@@ -27,6 +27,20 @@
 	"rate_up_4stars": ["Chixia", "Danjin", "Mortefi"],
     "rates": { "5star": 0.008, "4star": 0.06 }
   },
+  "suisui_v35_p2_banner": {
+    "name": "Blessings From Dewy Winds",
+    "featured_5star": "Suisui",
+    "standard_5stars": ["Verina", "Encore", "Calcharo", "Jianxin", "Lingyang"],
+	"rate_up_4stars": ["Baizhi", "Mortefi", "Lumi"],
+    "rates": { "5star": 0.008, "4star": 0.06 }
+  },
+  "aemeath_v35_p2_banner": {
+    "name": "Take Flight in Spring",
+    "featured_5star": "Aemeath",
+    "standard_5stars": ["Verina", "Encore", "Calcharo", "Jianxin", "Lingyang"],
+	"rate_up_4stars": ["Baizhi", "Mortefi", "Lumi"],
+    "rates": { "5star": 0.008, "4star": 0.06 }
+  },
   "qingxiao_v36_p1_banner": {
     "name": "Wind of Transcendence",
     "featured_5star": "Qingxiao",
