@@ -27,6 +27,27 @@
 	"rate_up_4stars": ["Chixia", "Danjin", "Mortefi"],
     "rates": { "5star": 0.008, "4star": 0.06 }
   },
+  "yangyang_xuanling_v35_p1_banner": {
+    "name": "Voices on Azure Feathers",
+    "featured_5star": "Yangyang: Xuanling",
+    "standard_5stars": ["Verina", "Encore", "Calcharo", "Jianxin", "Lingyang"],
+	"rate_up_4stars": ["Danjin", "Chixia", "Aalto"],
+    "rates": { "5star": 0.008, "4star": 0.06 }
+  },
+  "luuk_herssen_v35_p1_banner": {
+    "name": "When Winter Thaws",
+    "featured_5star": "Luuk Herssen",
+    "standard_5stars": ["Verina", "Encore", "Calcharo", "Jianxin", "Lingyang"],
+	"rate_up_4stars": ["Danjin", "Chixia", "Aalto"],
+    "rates": { "5star": 0.008, "4star": 0.06 }
+  },
+  "lynae_v35_p1_banner": {
+    "name": "Undefined Spectrum",
+    "featured_5star": "Lynae",
+    "standard_5stars": ["Verina", "Encore", "Calcharo", "Jianxin", "Lingyang"],
+	"rate_up_4stars": ["Danjin", "Chixia", "Aalto"],
+    "rates": { "5star": 0.008, "4star": 0.06 }
+  },
   "suisui_v35_p2_banner": {
     "name": "Blessings From Dewy Winds",
     "featured_5star": "Suisui",
