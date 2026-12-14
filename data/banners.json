@@ -27,6 +27,13 @@
 	"rate_up_4stars": ["Chixia", "Danjin", "Mortefi"],
     "rates": { "5star": 0.008, "4star": 0.06 }
   },
+  "lucilla_v34_p1_banner": {
+    "name": "Tomorrow in the Frame",
+    "featured_5star": "Lucilla",
+    "standard_5stars": ["Verina", "Encore", "Calcharo", "Jianxin", "Lingyang"],
+	"rate_up_4stars": ["Lumi", "Youhu", "Taoqi"],
+    "rates": { "5star": 0.008, "4star": 0.06 }
+  },
   "cartethyia_v34_p2_banner": {
     "name": "Dance in the Storm's Wake",
     "featured_5star": "Cartethyia",
