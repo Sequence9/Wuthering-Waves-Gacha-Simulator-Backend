@@ -27,6 +27,27 @@
 	"rate_up_4stars": ["Chixia", "Danjin", "Mortefi"],
     "rates": { "5star": 0.008, "4star": 0.06 }
   },
+  "denia_v33_p2_banner": {
+    "name": "False Promise for Tomorrow",
+    "featured_5star": "Denia",
+    "standard_5stars": ["Verina", "Encore", "Calcharo", "Jianxin", "Lingyang"],
+	"rate_up_4stars": ["Chixia", "Buling", "Yangyang"],
+    "rates": { "5star": 0.008, "4star": 0.06 }
+  },
+  "chisa_v33_p2_banner": {
+    "name": "Horizon of Dawnbreak",
+    "featured_5star": "Chisa",
+    "standard_5stars": ["Verina", "Encore", "Calcharo", "Jianxin", "Lingyang"],
+	"rate_up_4stars": ["Chixia", "Buling", "Yangyang"],
+    "rates": { "5star": 0.008, "4star": 0.06 }
+  },
+  "phrolova_v33_p2_banner": {
+    "name": "Requiem Without End",
+    "featured_5star": "Phrolova",
+    "standard_5stars": ["Verina", "Encore", "Calcharo", "Jianxin", "Lingyang"],
+	"rate_up_4stars": ["Chixia", "Buling", "Yangyang"],
+    "rates": { "5star": 0.008, "4star": 0.06 }
+  },
   "lucilla_v34_p1_banner": {
     "name": "Tomorrow in the Frame",
     "featured_5star": "Lucilla",
