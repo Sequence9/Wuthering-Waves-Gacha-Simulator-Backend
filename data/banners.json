@@ -27,6 +27,27 @@
 	"rate_up_4stars": ["Chixia", "Danjin", "Mortefi"],
     "rates": { "5star": 0.008, "4star": 0.06 }
   },
+  "hiyuki_v33_p1_banner": {
+    "name": "Thousand Futures Mirrored in Snow",
+    "featured_5star": "Hiyuki",
+    "standard_5stars": ["Verina", "Encore", "Calcharo", "Jianxin", "Lingyang"],
+	"rate_up_4stars": ["Baizhi", "Aalto", "Yuanwu"],
+    "rates": { "5star": 0.008, "4star": 0.06 }
+  },
+  "mornye_v33_p1_banner": {
+    "name": "Distant May the Starlights Be",
+    "featured_5star": "Mornye",
+    "standard_5stars": ["Verina", "Encore", "Calcharo", "Jianxin", "Lingyang"],
+	"rate_up_4stars": ["Baizhi", "Aalto", "Yuanwu"],
+    "rates": { "5star": 0.008, "4star": 0.06 }
+  },
+  "iuno_v33_p1_banner": {
+    "name": "Across Time's Waxes and Wanes",
+    "featured_5star": "Iuno",
+    "standard_5stars": ["Verina", "Encore", "Calcharo", "Jianxin", "Lingyang"],
+	"rate_up_4stars": ["Baizhi", "Aalto", "Yuanwu"],
+    "rates": { "5star": 0.008, "4star": 0.06 }
+  },
   "denia_v33_p2_banner": {
     "name": "False Promise for Tomorrow",
     "featured_5star": "Denia",
