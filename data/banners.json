@@ -27,6 +27,27 @@
 	"rate_up_4stars": ["Chixia", "Danjin", "Mortefi"],
     "rates": { "5star": 0.008, "4star": 0.06 }
   },
+  "lynae_v32_p2_banner": {
+    "name": "Undefined Spectrum",
+    "featured_5star": "Lynae",
+    "standard_5stars": ["Verina", "Encore", "Calcharo", "Jianxin", "Lingyang"],
+	"rate_up_4stars": ["Taoqi", "Youhu", "Danjin"],
+    "rates": { "5star": 0.008, "4star": 0.06 }
+  },
+  "zani_v32_p2_banner": {
+    "name": "Between Light and Shadow",
+    "featured_5star": "Zani",
+    "standard_5stars": ["Verina", "Encore", "Calcharo", "Jianxin", "Lingyang"],
+	"rate_up_4stars": ["Taoqi", "Youhu", "Danjin"],
+    "rates": { "5star": 0.008, "4star": 0.06 }
+  },
+  "phoebe_v32_p2_banner": {
+    "name": "With Hushed Whispers",
+    "featured_5star": "Phoebe",
+    "standard_5stars": ["Verina", "Encore", "Calcharo", "Jianxin", "Lingyang"],
+	"rate_up_4stars": ["Taoqi", "Youhu", "Danjin"],
+    "rates": { "5star": 0.008, "4star": 0.06 }
+  },
   "hiyuki_v33_p1_banner": {
     "name": "Thousand Futures Mirrored in Snow",
     "featured_5star": "Hiyuki",
