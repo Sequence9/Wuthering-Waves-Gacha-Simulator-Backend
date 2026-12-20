@@ -27,6 +27,20 @@
 	"rate_up_4stars": ["Chixia", "Danjin", "Mortefi"],
     "rates": { "5star": 0.008, "4star": 0.06 }
   },
+  "sigrika_v32_p1_banner": {
+    "name": "When the Runes Glitter",
+    "featured_5star": "Sigrika",
+    "standard_5stars": ["Verina", "Encore", "Calcharo", "Jianxin", "Lingyang"],
+	"rate_up_4stars": ["Yangyang", "Sanhua", "Buling"],
+    "rates": { "5star": 0.008, "4star": 0.06 }
+  },
+  "qiuyuan_v32_p1_banner": {
+    "name": "Wanderer Knows No Far and Near",
+    "featured_5star": "Qiuyuan",
+    "standard_5stars": ["Verina", "Encore", "Calcharo", "Jianxin", "Lingyang"],
+	"rate_up_4stars": ["Yangyang", "Sanhua", "Buling"],
+    "rates": { "5star": 0.008, "4star": 0.06 }
+  },
   "lynae_v32_p2_banner": {
     "name": "Undefined Spectrum",
     "featured_5star": "Lynae",
