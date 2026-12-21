@@ -27,6 +27,20 @@
 	"rate_up_4stars": ["Chixia", "Danjin", "Mortefi"],
     "rates": { "5star": 0.008, "4star": 0.06 }
   },
+  "luuk_herssen_v31_p2_banner": {
+    "name": "When Winter Thaws",
+    "featured_5star": "Luuk Herssen",
+    "standard_5stars": ["Verina", "Encore", "Calcharo", "Jianxin", "Lingyang"],
+	"rate_up_4stars": ["Sanhua", "Lumi", "Yuanwu"],
+    "rates": { "5star": 0.008, "4star": 0.06 }
+  },
+  "galbrena_v31_p2_banner": {
+    "name": "From Ashes",
+    "featured_5star": "Galbrena",
+    "standard_5stars": ["Verina", "Encore", "Calcharo", "Jianxin", "Lingyang"],
+	"rate_up_4stars": ["Sanhua", "Lumi", "Yuanwu"],
+    "rates": { "5star": 0.008, "4star": 0.06 }
+  },
   "sigrika_v32_p1_banner": {
     "name": "When the Runes Glitter",
     "featured_5star": "Sigrika",
