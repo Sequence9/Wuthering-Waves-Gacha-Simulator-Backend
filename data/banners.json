@@ -27,6 +27,27 @@
 	"rate_up_4stars": ["Chixia", "Danjin", "Mortefi"],
     "rates": { "5star": 0.008, "4star": 0.06 }
   },
+  "aemeath_v31_p1_banner": {
+    "name": "Take Flight in Spring",
+    "featured_5star": "Aemeath",
+    "standard_5stars": ["Verina", "Encore", "Calcharo", "Jianxin", "Lingyang"],
+	"rate_up_4stars": ["Mortefi", "Taoqi", "Aalto"],
+    "rates": { "5star": 0.008, "4star": 0.06 }
+  },
+  "chisa_v31_p1_banner": {
+    "name": "Horizon of Dawnbreak",
+    "featured_5star": "Chisa",
+    "standard_5stars": ["Verina", "Encore", "Calcharo", "Jianxin", "Lingyang"],
+	"rate_up_4stars": ["Mortefi", "Taoqi", "Aalto"],
+    "rates": { "5star": 0.008, "4star": 0.06 }
+  },
+  "lupa_v31_p1_banner": {
+    "name": "Roar of Triumph",
+    "featured_5star": "Lupa",
+    "standard_5stars": ["Verina", "Encore", "Calcharo", "Jianxin", "Lingyang"],
+	"rate_up_4stars": ["Mortefi", "Taoqi", "Aalto"],
+    "rates": { "5star": 0.008, "4star": 0.06 }
+  },
   "luuk_herssen_v31_p2_banner": {
     "name": "When Winter Thaws",
     "featured_5star": "Luuk Herssen",
