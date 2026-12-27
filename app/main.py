@@ -1,4 +1,5 @@
 from fastapi import FastAPI, HTTPException
+from fastapi.responses import FileResponse
 from .database import RedisManager
 from .gacha_logic import perform_pull
 from .models import GachaResponse
@@ -18,6 +19,16 @@ STANDARD_4STAR_POOL = [
 banner_path = Path(__file__).resolve().parents[1] / "data" / "banners.json"
 with banner_path.open(encoding="utf-8") as f:
     BANNERS = json.load(f)
+
+@app.get("/", include_in_schema=False)
+def banner_browser():
+    return FileResponse(Path(__file__).with_name("index.html"))
+
+
+@app.get("/banners")
+def list_banners():
+    return BANNERS
+
 
 @app.get("/health")
 def health_check():
