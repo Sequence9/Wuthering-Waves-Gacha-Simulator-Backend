@@ -27,6 +27,27 @@
 	"rate_up_4stars": ["Chixia", "Danjin", "Mortefi"],
     "rates": { "5star": 0.008, "4star": 0.06 }
   },
+  "mornye_v30_p2_banner": {
+    "name": "Distant May the Starlights Be",
+    "featured_5star": "Mornye",
+    "standard_5stars": ["Verina", "Encore", "Calcharo", "Jianxin", "Lingyang"],
+	"rate_up_4stars": ["Chixia", "Sanhua", "Danjin"],
+    "rates": { "5star": 0.008, "4star": 0.06 }
+  },
+  "augusta_v30_p2_banner": {
+    "name": "Eternal Radiance on the Crown",
+    "featured_5star": "Augusta",
+    "standard_5stars": ["Verina", "Encore", "Calcharo", "Jianxin", "Lingyang"],
+	"rate_up_4stars": ["Chixia", "Sanhua", "Danjin"],
+    "rates": { "5star": 0.008, "4star": 0.06 }
+  },
+  "iuno_v30_p2_banner": {
+    "name": "Across Time's Waxes and Wanes",
+    "featured_5star": "Iuno",
+    "standard_5stars": ["Verina", "Encore", "Calcharo", "Jianxin", "Lingyang"],
+	"rate_up_4stars": ["Chixia", "Sanhua", "Danjin"],
+    "rates": { "5star": 0.008, "4star": 0.06 }
+  },
   "aemeath_v31_p1_banner": {
     "name": "Take Flight in Spring",
     "featured_5star": "Aemeath",
