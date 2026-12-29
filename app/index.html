@@ -20,6 +20,12 @@
   b { color: #ffda8d }
   ul { display: flex; flex-wrap: wrap; gap: .6rem; padding: 0; list-style: none }
   li { background: #323c55; border-radius: .4rem; padding: .45rem .9rem }
+  button { width: 100%; margin-top: 1.5rem; padding: .85rem; font: inherit; font-weight: bold;
+           background: #ffda8d; color: #181c2b; border: none; border-radius: .6rem; cursor: pointer }
+  button:disabled { opacity: .65; cursor: wait }
+  button:focus-visible { outline: 3px solid #88efff; outline-offset: 3px }
+  output { display: block; margin-top: 1rem; overflow-wrap: anywhere }
+  output:empty { margin: 0 }
 </style>
 <main>
   <header><strong>✧ CONVENE</strong><small>Banner browser</small></header>
@@ -34,11 +40,49 @@
     <ul></ul>
     <small id="rates"></small>
   </article>
+  <button type="button" hidden>Pull once</button>
+  <output aria-live="polite"></output>
 </main>
 <script>
   const select = document.querySelector('#banner');
   const statusLine = document.querySelector('[role=status]');
   const card = document.querySelector('article');
+
+  const pullButton = document.querySelector('button');
+  const result = document.querySelector('output');
+
+  function browserId() {
+    const key = 'convene.userId';
+    let id = localStorage.getItem(key);
+    if (!id) {
+      const bytes = crypto.getRandomValues(new Uint8Array(16));
+      id = 'web_' + Array.from(bytes, byte => byte.toString(16).padStart(2, '0')).join('');
+      localStorage.setItem(key, id);
+    }
+    return id;
+  }
+
+  pullButton.addEventListener('click', async () => {
+    select.disabled = pullButton.disabled = true;
+    result.textContent = 'Pulling…';
+    let userId;
+    try {
+      userId = browserId();
+      const url = '/pull/' + encodeURIComponent(select.value) + '?user_id=' + encodeURIComponent(userId);
+      const response = await fetch(url, { method: 'POST', signal: AbortSignal.timeout(15000) });
+      if (!response.ok) throw new Error('Pull failed');
+      const { pulls, current_pity, has_guarantee } = await response.json();
+      const pull = pulls[0];
+      result.textContent = pull.rarity + '★ ' + pull.item + (pull.is_featured ? ' · Featured' : '')
+        + ' · 5★ pity: ' + current_pity + (has_guarantee ? ' · Next 5★ guaranteed featured' : '');
+    } catch {
+      result.textContent = userId
+        ? 'Could not confirm the result. This pull may still count.'
+        : 'Enable browser storage to keep your pulls separate.';
+    } finally {
+      select.disabled = pullButton.disabled = false;
+    }
+  });
 
   function phase(id) {
     const match = id.match(/_v(\d+)(\d)_p(\d+)_banner$/);
@@ -60,6 +104,7 @@
       select.add(new Option(phase(id) + ' — ' + banners[id].featured_5star, id));
     }
     function render() {
+      result.textContent = '';
       const banner = banners[select.value];
       card.querySelector('h1').textContent = banner.featured_5star;
       card.querySelector('#title').textContent = banner.name;
@@ -77,6 +122,7 @@
     select.disabled = false;
     statusLine.hidden = true;
     card.hidden = false;
+    pullButton.hidden = false;
   }
 
   loadBanners().catch(() => {
