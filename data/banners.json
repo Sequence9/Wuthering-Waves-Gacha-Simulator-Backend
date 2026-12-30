@@ -27,6 +27,27 @@
 	"rate_up_4stars": ["Chixia", "Danjin", "Mortefi"],
     "rates": { "5star": 0.008, "4star": 0.06 }
   },
+  "lynae_v30_p1_banner": {
+    "name": "Undefined Spectrum",
+    "featured_5star": "Lynae",
+    "standard_5stars": ["Verina", "Encore", "Calcharo", "Jianxin", "Lingyang"],
+	"rate_up_4stars": ["Yangyang", "Youhu", "Baizhi"],
+    "rates": { "5star": 0.008, "4star": 0.06 }
+  },
+  "cartethyia_v30_p1_banner": {
+    "name": "Dance in the Storm's Wake",
+    "featured_5star": "Cartethyia",
+    "standard_5stars": ["Verina", "Encore", "Calcharo", "Jianxin", "Lingyang"],
+	"rate_up_4stars": ["Yangyang", "Youhu", "Baizhi"],
+    "rates": { "5star": 0.008, "4star": 0.06 }
+  },
+  "ciaccona_v30_p1_banner": {
+    "name": "Through Verses and Rhythms",
+    "featured_5star": "Ciaccona",
+    "standard_5stars": ["Verina", "Encore", "Calcharo", "Jianxin", "Lingyang"],
+	"rate_up_4stars": ["Yangyang", "Youhu", "Baizhi"],
+    "rates": { "5star": 0.008, "4star": 0.06 }
+  },
   "mornye_v30_p2_banner": {
     "name": "Distant May the Starlights Be",
     "featured_5star": "Mornye",
