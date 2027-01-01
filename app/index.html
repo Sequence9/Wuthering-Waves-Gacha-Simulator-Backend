@@ -20,11 +20,12 @@
   b { color: #ffda8d }
   ul { display: flex; flex-wrap: wrap; gap: .6rem; padding: 0; list-style: none }
   li { background: #323c55; border-radius: .4rem; padding: .45rem .9rem }
+  .actions { display: flex; gap: .75rem }
   button { width: 100%; margin-top: 1.5rem; padding: .85rem; font: inherit; font-weight: bold;
            background: #ffda8d; color: #181c2b; border: none; border-radius: .6rem; cursor: pointer }
   button:disabled { opacity: .65; cursor: wait }
   button:focus-visible { outline: 3px solid #88efff; outline-offset: 3px }
-  output { display: block; margin-top: 1rem; overflow-wrap: anywhere }
+  output { white-space: pre-line; display: block; margin-top: 1rem; overflow-wrap: anywhere }
   output:empty { margin: 0 }
 </style>
 <main>
@@ -40,7 +41,10 @@
     <ul></ul>
     <small id="rates"></small>
   </article>
-  <button type="button" hidden>Pull once</button>
+  <div class="actions">
+    <button type="button" hidden>Pull once</button>
+    <button type="button" id="ten" hidden>Pull 10</button>
+  </div>
   <output aria-live="polite"></output>
 </main>
 <script>
@@ -49,6 +53,7 @@
   const card = document.querySelector('article');
 
   const pullButton = document.querySelector('button');
+  const tenButton = document.querySelector('#ten');
   const result = document.querySelector('output');
 
   function browserId() {
@@ -62,27 +67,39 @@
     return id;
   }
 
-  pullButton.addEventListener('click', async () => {
-    select.disabled = pullButton.disabled = true;
-    result.textContent = 'Pulling…';
+  pullButton.addEventListener('click', () => pullBatch(1));
+  tenButton.addEventListener('click', () => pullBatch(10));
+
+  async function pullBatch(count) {
+    select.disabled = pullButton.disabled = tenButton.disabled = true;
+    const items = [];
     let userId;
     try {
       userId = browserId();
       const url = '/pull/' + encodeURIComponent(select.value) + '?user_id=' + encodeURIComponent(userId);
-      const response = await fetch(url, { method: 'POST', signal: AbortSignal.timeout(15000) });
-      if (!response.ok) throw new Error('Pull failed');
-      const { pulls, current_pity, has_guarantee } = await response.json();
-      const pull = pulls[0];
-      result.textContent = pull.rarity + '★ ' + pull.item + (pull.is_featured ? ' · Featured' : '')
-        + ' · 5★ pity: ' + current_pity + (has_guarantee ? ' · Next 5★ guaranteed featured' : '');
+      // Each request updates the pity state used by the next pull.
+      for (let i = 1; i <= count; i++) {
+        result.textContent = 'Pulling ' + i + ' of ' + count + '…';
+        const response = await fetch(url, { method: 'POST', signal: AbortSignal.timeout(15000) });
+        if (!response.ok) throw new Error('Pull failed');
+        const { pulls, current_pity, has_guarantee } = await response.json();
+        const pull = pulls[0];
+        const prefix = count > 1 ? i + '. ' : '';
+        items.push(prefix + pull.rarity + '★ ' + pull.item + (pull.is_featured ? ' · Featured' : ''));
+        if (i === count) {
+          result.textContent = items.join('\n') + '\n5★ pity: ' + current_pity
+            + (has_guarantee ? ' · Next 5★ guaranteed featured' : '');
+        }
+      }
     } catch {
-      result.textContent = userId
-        ? 'Could not confirm the result. This pull may still count.'
+      const message = userId
+        ? 'Could not confirm pull ' + (items.length + 1) + '. It may still count. No further pulls sent.'
         : 'Enable browser storage to keep your pulls separate.';
+      result.textContent = [...items, message].join('\n');
     } finally {
-      select.disabled = pullButton.disabled = false;
+      select.disabled = pullButton.disabled = tenButton.disabled = false;
     }
-  });
+  }
 
   function phase(id) {
     const match = id.match(/_v(\d+)(\d)_p(\d+)_banner$/);
@@ -122,7 +139,7 @@
     select.disabled = false;
     statusLine.hidden = true;
     card.hidden = false;
-    pullButton.hidden = false;
+    pullButton.hidden = tenButton.hidden = false;
   }
 
   loadBanners().catch(() => {
