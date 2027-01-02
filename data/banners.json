@@ -27,6 +27,20 @@
 	"rate_up_4stars": ["Chixia", "Danjin", "Mortefi"],
     "rates": { "5star": 0.008, "4star": 0.06 }
   },
+  "phrolova_v28_p2_banner": {
+    "name": "Requiem Without End",
+    "featured_5star": "Phrolova",
+    "standard_5stars": ["Verina", "Encore", "Calcharo", "Jianxin", "Lingyang"],
+	"rate_up_4stars": ["Buling", "Danjin", "Chixia"],
+    "rates": { "5star": 0.008, "4star": 0.06 }
+  },
+  "cantarella_v28_p2_banner": {
+    "name": "Neptune's Lullaby",
+    "featured_5star": "Cantarella",
+    "standard_5stars": ["Verina", "Encore", "Calcharo", "Jianxin", "Lingyang"],
+	"rate_up_4stars": ["Buling", "Danjin", "Chixia"],
+    "rates": { "5star": 0.008, "4star": 0.06 }
+  },
   "lynae_v30_p1_banner": {
     "name": "Undefined Spectrum",
     "featured_5star": "Lynae",
